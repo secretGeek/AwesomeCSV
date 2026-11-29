@@ -112,6 +112,7 @@ Here are some awesome tools for dealing with CSV:
 - [Fake Name Generator](https://www.fakenamegenerator.com/order.php) - Generate fake names with other identity data in bulk for testing.
 - [Mockium](https://softwium.com/mockium/) - Test data generator for CSV / JSON / SQL / XML.
 - [Mockaroo](https://www.mockaroo.com/) - Random data generator for CSV / JSON / SQL / Excel.
+- [DataSwitch Pro Test Data Generator](https://dataswitchpro.com/test-data-generator/) - Consistent fake data (emails match names, dates in order, unique keys) for CSV / JSON / SQL / Excel, up to 1M rows in the browser, with an [open-source engine](https://github.com/caminillov10/test-data-generator).
 
 
 ## Data
