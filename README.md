@@ -67,6 +67,7 @@ Here are some awesome tools for dealing with CSV:
 - [csvstudio](http://www.csvstudio.com/) - A smart app to repair syntax errors in very large CSV files.
 - [scrubcsv](https://github.com/faradayio/scrubcsv) - Remove bad records from a CSV file and normalize (requires rust)
 - [reconcile-csv](https://github.com/OpenRefine/reconcile-csv/blob/master/README.md) - Find relationships between a set of related CSVs
+- [CSV mojibake repair](https://barnascuhel972-arch.github.io/csv-audit/tool.html) - Re-decodes a CSV or XLSX whose text is garbled (GBK, Big5, Shift_JIS or EUC-JP bytes read as cp1252 or UTF-8), in the browser; when two encodings both decode cleanly it shows both readings instead of picking one. Free, no signup.
 
 ## Generate Table Schema
 
