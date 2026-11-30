@@ -2,6 +2,7 @@ Category,Name,URL,Description
 Awesome CSV Tools,NimbleText/Live,https://NimbleText.com/Live,"Use patterns to manipulate CSV; the world's simplest code generator"
 Awesome CSV Tools,PapaParse,https://www.papaparse.com,"A powerful in-browser CSV parser"
 Awesome CSV Tools,CSVKit,http://csvkit.readthedocs.org/en/0.7.3/,"CSV utilities that includes csvsql / csvgrep / csvstat and more"
+Awesome CSV Tools,CSV Rescue,https://github.com/amnzldai-hub/csv-rescue,"Dependency-free Python CLI for trimming fields, removing blank and duplicate records, and producing a JSON change report without overwriting source files"
 Awesome CSV Tools,XSV,https://github.com/BurntSushi/xsv,"A fast CSV command-line toolkit written in Rust"
 Awesome CSV Tools,sed (gnu tool),https://www.gnu.org/software/sed/manual/sed.html,"Stream editor"
 Awesome CSV Tools,gawk (gnu tool),https://www.gnu.org/software/gawk/manual/gawk.html,"Text processing and data extraction using [awk](http://pubs.opengroup.org/onlinepubs/009695399/utilities/awk.html)"
