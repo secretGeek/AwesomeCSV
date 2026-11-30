@@ -85,6 +85,7 @@ Here are some awesome tools for dealing with CSV:
 ### Convert to or from CSV
 
 - [CSV to Table](https://github.com/vividvilla/csvtotable) - Convert CSV files to searchable and sortable HTML table.
+- [DofunTools CSV Delimiter Converter](https://dofuntools.com/csv/change-csv-separator) - Convert CSV between comma, semicolon, tab, and custom single-character separators in the browser, preserving quoted fields.
 
 ### CSV <-> JSON
 
