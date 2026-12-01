@@ -60,6 +60,7 @@ Here are some awesome tools for dealing with CSV:
 - [Data Wrangler](https://github.com/microsoft/vscode-data-wrangler) - Data Wrangler is a code-centric data cleaning tool that is integrated into VS Code and VS Code Jupyter Notebooks.
 - [CSV to SQL](https://monapdx.github.io/Frontend-Widgets/csv-to-sql.html) - Upload a CSV file, set a table name, and generate SQL inserts instantly.
 - [SmoothCSV](https://smoothcsv.com) - A fast, powerful, and intuitive CSV editor for Mac, Windows, and Linux.
+- [RowSlate](https://lukaslabs.top/rowslate) - Zero-dependency VS Code/Cursor extension (plus a free offline [browser CSV/Excel/Parquet diff tool](https://lukaslabs.top/tools/excel-csv-diff)) that streams 200 MB+ CSV files via byte-offset indexing and provides primary-key Visual Git Diff.
 
 ### Repair or Validate CSV
 
