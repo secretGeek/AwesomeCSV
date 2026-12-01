@@ -63,6 +63,7 @@ Here are some awesome tools for dealing with CSV:
 
 ### Repair or Validate CSV
 
+- [csvfix](https://github.com/DaoYewochengla/csvfix) - Python CLI + browser UI for messy CJK exports: repairs GBK/GB18030 mojibake, merged header cells, title rows above the header, and numbers stored as text; runs locally, nothing is uploaded.
 - [Csvlint.go](https://github.com/Clever/csvlint) - Command line tool for validating CSV files against RFC 4180.
 - [csvstudio](http://www.csvstudio.com/) - A smart app to repair syntax errors in very large CSV files.
 - [scrubcsv](https://github.com/faradayio/scrubcsv) - Remove bad records from a CSV file and normalize (requires rust)
