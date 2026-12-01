@@ -62,6 +62,7 @@ Tools,ParaText,https://github.com/wiseio/paratext,"CSV parsing at 2.5 GB per sec
 Tools,CSVGet,http://github.com/fizx/csvget/tree/master,"Get structured data from sites as CSV."
 Tools,CSVfix,https://code.google.com/p/csvfix/,"A tool for manipulating CSV data."
 Tools,Tad,https://www.tadviewer.com,"A fast free cross-platform CSV viewer."
+Tools,DataDemon CSV Viewer,https://datademon.co.uk/tools/csv-viewer/,"Inspect, search and filter CSV or TSV locally in the browser, then export matching rows without uploading the file."
 Tools,Nvd3-tags,http://blog.tryolabs.com/2015/02/27/nvd3-tags-a-tiny-library-for-making-charts-from-csv-data/,"A tiny library for making charts from csv data."
 Tools,Powershell: Import-CSV,https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/import-csv,"Powerful in-built facility for dealing with CSV, ([example](https://gist.github.com/dfinke/786ba9edae1b0265ada10b36a7a11ba9))."
 Tools,CSV Tools,https://onlinecsvtools.com/,"A collection of useful CSV utilities."
