@@ -67,6 +67,7 @@ Here are some awesome tools for dealing with CSV:
 - [csvstudio](http://www.csvstudio.com/) - A smart app to repair syntax errors in very large CSV files.
 - [scrubcsv](https://github.com/faradayio/scrubcsv) - Remove bad records from a CSV file and normalize (requires rust)
 - [reconcile-csv](https://github.com/OpenRefine/reconcile-csv/blob/master/README.md) - Find relationships between a set of related CSVs
+- [clean_csv.py](https://github.com/ir20041011-create/freelancer-spreadsheet-tools/blob/master/csv/clean_csv.py) - Merge a folder of CSV exports, remove duplicates by a key column, move unparseable rows to a review sheet and check that row counts reconcile (Python/pandas).
 
 ## Generate Table Schema
 
