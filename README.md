@@ -67,6 +67,7 @@ Here are some awesome tools for dealing with CSV:
 - [csvstudio](http://www.csvstudio.com/) - A smart app to repair syntax errors in very large CSV files.
 - [scrubcsv](https://github.com/faradayio/scrubcsv) - Remove bad records from a CSV file and normalize (requires rust)
 - [reconcile-csv](https://github.com/OpenRefine/reconcile-csv/blob/master/README.md) - Find relationships between a set of related CSVs
+- [Table Tools](https://mycroft-sherlock.github.io/table-tools/) - Two browser-only utilities: a cleaner (dedupe, drop empty rows, split columns, GBK mojibake repair) and a two-table diff that surfaces duplicate keys and the silent VLOOKUP misses that come from them. No upload, no install, single HTML file.
 
 ## Generate Table Schema
 
