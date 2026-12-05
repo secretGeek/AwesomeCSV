@@ -85,6 +85,7 @@ Here are some awesome tools for dealing with CSV:
 ### Convert to or from CSV
 
 - [CSV to Table](https://github.com/vividvilla/csvtotable) - Convert CSV files to searchable and sortable HTML table.
+- [Simply Finance CSV Converter](https://import.simplyfinance.app/) - Convert budgeting exports and spreadsheet transactions into a normalized CSV with a preview. Files are processed locally in the browser.
 
 ### CSV <-> JSON
 
