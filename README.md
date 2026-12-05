@@ -67,6 +67,7 @@ Here are some awesome tools for dealing with CSV:
 - [csvstudio](http://www.csvstudio.com/) - A smart app to repair syntax errors in very large CSV files.
 - [scrubcsv](https://github.com/faradayio/scrubcsv) - Remove bad records from a CSV file and normalize (requires rust)
 - [reconcile-csv](https://github.com/OpenRefine/reconcile-csv/blob/master/README.md) - Find relationships between a set of related CSVs
+- [Saved CSV mapping preflight](https://kit.chcbz.net/tools/csv-saved-mapping-header-review/) - Check a saved import mapping for missing or ambiguous CSV headings and removed destination fields, locally in the browser.
 
 ## Generate Table Schema
 
