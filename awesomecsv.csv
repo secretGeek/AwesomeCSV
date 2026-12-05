@@ -111,3 +111,4 @@ Standards,CSVY,https://csvy.org/,"A standard for adding a YAML header to CSV fil
 META: Other similar lists,structured-text-tools,https://github.com/dbohdan/structured-text-tools,"List of command line tools for manipulating CSV / XML / HTML / JSON / INI etc."
 META: Other similar lists,META-META,https://raw.githubusercontent.com/secretGeek/AwesomeCSV/master/awesomecsv.csv,"**This list as CSV**."
 META: Other similar lists,META-META-META,https://nimbletext.com/Live/-971009575/,"A NimbleText pattern that produces this markdown page from this list as a CSV."
+Awesome CSV Tools,csvfix,https://github.com/claudelaptop650-ctrl/csvfix,"Dependency-free command-line tool that trims whitespace, snake_cases headers, and drops empty rows and exact duplicates"
