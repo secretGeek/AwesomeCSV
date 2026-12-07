@@ -73,6 +73,7 @@ Tools,Mockaroo,https://www.mockaroo.com/,"Random data generator for CSV / JSON /
 Tools,"Ron's CSV Editor",https://www.ronsplace.eu/products/ronseditor,"Handles big files, does miraculous things. A timeless editor for a timeless format."
 Tools,Rainbow CSV plugins,https://github.com/mechatroner/rainbow_csv#rainbow-csv-in-other-editors,"Collection of text editor plugins for CSV/TSV syntax highlighting. Available for [Vim](https://github.com/mechatroner/rainbow_csv), [VS Code](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv), [Atom](https://atom.io/packages/rainbow-csv), [Sublime Text](https://packagecontrol.io/packages/rainbow_csv) and other editors."
 Tools,Mighty Merge,https://mightymerge.io/,"Join/union CSV files."
+Tools,JoinScope,https://github.com/Junghwan0516/joinscope,"Browser-local CSV join audits with exact decimal totals, source-row evidence, and offline HTML reports."
 Tools,VisiData,https://www.visidata.org/,"Interactive, powerful, high-throughput csv explorer/manipulator, right in your terminal."
 Repair or Validate CSV,Csvlint.go,https://github.com/Clever/csvlint,"Command line tool for validating CSV files against RFC 4180."
 Repair or Validate CSV,csvstudio,http://www.csvstudio.com,"A smart app to repair syntax errors in very large CSV files."
