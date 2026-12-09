@@ -34,6 +34,7 @@ Here are some awesome tools for dealing with CSV:
 - [NimbleText/Live](https://NimbleText.com/Live) - Use patterns to manipulate CSV; the world's simplest code generator *.
 - [PapaParse](https://www.papaparse.com) - A powerful in-browser CSV parser.
 - [d3-dsv](https://github.com/d3/d3-dsv) - d3.js parser and formatter module for delimiter-separated values.
+- [df-script](https://df-script.js.org) - 42kB, zero-dependency, vectorized TypeScript/JavaScript DataFrame engine for browser and Node.js with built-in CSV/JSON I/O and 350+ Polars-inspired operations.
 - [CSVKit](https://csvkit.readthedocs.io/) - CSV utilities that includes csvsql / csvgrep / csvstat and more.
 - [QSV](https://github.com/dathere/qsv) - A fast CSV command-line toolkit written in Rust, (an update to xsv).
 - [sed (gnu tool)](https://www.gnu.org/software/sed/manual/sed.html) - Stream editor.
