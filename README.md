@@ -81,6 +81,7 @@ Here are some awesome tools for dealing with CSV:
 - [q](https://harelba.github.io/q/) - Run SQL Directly on CSV Files
 - [RBQL](https://rbql.org) - Rainbow Query Language, a SQL-like language with JavaScript or Python backend.
 - [PSKit Query](https://github.com/dfinke/PSKit#sql-query) &mdash; Powershell module lets you run simple queries over objects, including imported with csv
+- [Blinkql](https://blinkql.karthik.nz) - Run SQL on CSV and TSV files in the browser with DuckDB-Wasm; nothing is uploaded.
 
 ### Convert to or from CSV
 

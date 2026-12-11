@@ -84,6 +84,7 @@ Treat CSV as SQL,Datasette Facets,https://simonwillison.net/2018/May/20/datasett
 Treat CSV as SQL,q,https://harelba.github.io/q/,"Run SQL directly on CSV files."
 Treat CSV as SQL,RBQL,https://rbql.org,"Rainbow Query Language, a SQL-like language with JavaScript or Python backend."
 Treat CSV as SQL,PSKit Query,https://github.com/dfinke/PSKit#sql-query,"Powershell module lets you run simple queries over objects, including imported with csv."
+Treat CSV as SQL,Blinkql,https://blinkql.karthik.nz,"Run SQL on CSV and TSV files in the browser with DuckDB-Wasm; nothing is uploaded."
 Convert to or from CSV,CSV to Table,https://github.com/vividvilla/csvtotable,"Convert CSV files to searchable and sortable HTML table."
 CSV <-> JSON,Agnes,http://www.secretgeek.net/agnes/twoWay.html,"Two way Csv to Json **."
 CSV <-> JSON,csv2json,https://www.csvjson.com/csv2json,"Online tool to convert your CSV or TSV formatted data to JSON and [vice versa](https://www.csvjson.com/json2csv)."
