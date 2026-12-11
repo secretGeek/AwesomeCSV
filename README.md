@@ -85,6 +85,7 @@ Here are some awesome tools for dealing with CSV:
 ### Convert to or from CSV
 
 - [CSV to Table](https://github.com/vividvilla/csvtotable) - Convert CSV files to searchable and sortable HTML table.
+- [Qdcto CSV to HTML](https://qdcto.com/pages/csv_to_html.html) - Preview a table and copy its HTML with configurable headers, styles and borders (Chinese interface).
 
 ### CSV <-> JSON
 
