@@ -67,7 +67,7 @@ Here are some awesome tools for dealing with CSV:
 - [csvstudio](http://www.csvstudio.com/) - A smart app to repair syntax errors in very large CSV files.
 - [scrubcsv](https://github.com/faradayio/scrubcsv) - Remove bad records from a CSV file and normalize (requires rust)
 - [reconcile-csv](https://github.com/OpenRefine/reconcile-csv/blob/master/README.md) - Find relationships between a set of related CSVs
-- [Variant Shift](https://developer-release-checks.peakedart9.chatgpt.site/variant-shift/) - Compare Shopify product CSV exports for variant changes before importing a replacement catalog.
+- [Variant Shift](https://github.com/vova12345678910/variant-shift-shopify-csv) - Report the record numbers of repeated Shopify SKUs without dropping leading zeros.
 
 ## Generate Table Schema
 
