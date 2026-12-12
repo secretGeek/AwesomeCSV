@@ -85,6 +85,7 @@ Here are some awesome tools for dealing with CSV:
 ### Convert to or from CSV
 
 - [CSV to Table](https://github.com/vividvilla/csvtotable) - Convert CSV files to searchable and sortable HTML table.
+- [html-table-colspan-csv-markdown](https://github.com/ballostark-wq/html-table-colspan-csv-markdown) - Zero-dependency CLI to convert complex HTML tables (with nested `rowspan` and `colspan`) into aligned RFC 4180 / UTF-8 BOM CSV.
 
 ### CSV <-> JSON
 
