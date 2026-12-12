@@ -60,6 +60,7 @@ Here are some awesome tools for dealing with CSV:
 - [Data Wrangler](https://github.com/microsoft/vscode-data-wrangler) - Data Wrangler is a code-centric data cleaning tool that is integrated into VS Code and VS Code Jupyter Notebooks.
 - [CSV to SQL](https://monapdx.github.io/Frontend-Widgets/csv-to-sql.html) - Upload a CSV file, set a table name, and generate SQL inserts instantly.
 - [SmoothCSV](https://smoothcsv.com) - A fast, powerful, and intuitive CSV editor for Mac, Windows, and Linux.
+- [CSV Cleaner Free](https://worriedly-milo-989.rehost.page/?utm_campaign=awesome_csv) - Dedupe and tidy messy CSVs locally in your browser: trims spaces, drops empty rows, removes duplicate rows and lowercases email columns (free up to 50 rows).
 
 ### Repair or Validate CSV
 
