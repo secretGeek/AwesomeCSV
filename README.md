@@ -61,6 +61,8 @@ Here are some awesome tools for dealing with CSV:
 - [CSV to SQL](https://monapdx.github.io/Frontend-Widgets/csv-to-sql.html) - Upload a CSV file, set a table name, and generate SQL inserts instantly.
 - [SmoothCSV](https://smoothcsv.com) - A fast, powerful, and intuitive CSV editor for Mac, Windows, and Linux.
 
+- [CSV Quantity Check Pack](https://zhangster573.gumroad.com/l/csv-quantity-check) - Paid (USD 29) Python 3.10+ tool that compares prepared order and warehouse-event quantities by order ID and SKU, with an HTML report and source-row references.
+
 ### Repair or Validate CSV
 
 - [Csvlint.go](https://github.com/Clever/csvlint) - Command line tool for validating CSV files against RFC 4180.
