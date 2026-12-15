@@ -93,9 +93,6 @@ Here are some awesome tools for dealing with CSV:
 - [csv-to-json](https://mango-is.com/tools/csv-to-json/) - Easy, privacy-friendly and offline-first online csv to json converter.
 - [JsonToCsvTool](https://jsontocsvtool.com/) - Free in-browser JSON to CSV converter, nothing uploaded.
 
-- [JsonToCsvTool](https://jsontocsvtool.com/) - Free in-browser JSON to CSV converter, nothing uploaded.
-- [JsonToCsvTool](https://jsontocsvtool.com/) - Free in-browser JSON to CSV converter, nothing uploaded.
-
 
 ## Essays
 
