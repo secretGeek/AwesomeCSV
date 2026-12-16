@@ -106,6 +106,7 @@ Here are some awesome tools for dealing with CSV:
 - [So You Want To Write Your Own CSV code?](http://thomasburette.com/blog/2014/05/25/so-you-want-to-write-your-own-CSV-code/) - Thomas Burette.
 - [Falsehoods Programmers Believe About CSVs](https://donatstudios.com/Falsehoods-Programmers-Believe-About-CSVs) - Jesse Donat.
 - [ASCII Delimited Text - Not CSV or TAB delimited text](https://ronaldduncan.wordpress.com/2009/10/31/text-file-formats-ascii-delimited-text-not-csv-or-tab-delimited-text/) - Ronald Duncan.
+- [Wedding & Event Guest-List CSV Cleaning Guide & Schema](https://github.com/SeatingChartPlan/wedding-seating-chart-print-specs/blob/main/guides/guest-list-csv-cleaning-guide.md) - MIT-licensed guide and 121-alias JSON schema for normalizing messy guest-list CSVs (UTF-8+BOM, RFC 4180 quoting, formula injection defense, and preserving allergy columns).
 
 ## Generate Data
 
