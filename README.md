@@ -85,6 +85,7 @@ Here are some awesome tools for dealing with CSV:
 ### Convert to or from CSV
 
 - [CSV to Table](https://github.com/vividvilla/csvtotable) - Convert CSV files to searchable and sortable HTML table.
+- [csvreport.py](https://github.com/ntoledo319/solo-automation-toolkit) - Zero-dependency Python stdlib CLI that converts messy CSV exports (BOMs, currency strings, ragged rows) into Markdown or HTML summary reports with monthly rollups.
 
 ### CSV <-> JSON
 
