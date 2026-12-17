@@ -85,6 +85,7 @@ Here are some awesome tools for dealing with CSV:
 ### Convert to or from CSV
 
 - [CSV to Table](https://github.com/vividvilla/csvtotable) - Convert CSV files to searchable and sortable HTML table.
+- [LineSheetCraft](https://linesheetcraft.com/) - Convert a product CSV into a paginated wholesale PDF line sheet and formula-checked Excel order form entirely in the browser (local-first, nothing is uploaded).
 
 ### CSV <-> JSON
 
