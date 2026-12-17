@@ -60,6 +60,7 @@ Here are some awesome tools for dealing with CSV:
 - [Data Wrangler](https://github.com/microsoft/vscode-data-wrangler) - Data Wrangler is a code-centric data cleaning tool that is integrated into VS Code and VS Code Jupyter Notebooks.
 - [CSV to SQL](https://monapdx.github.io/Frontend-Widgets/csv-to-sql.html) - Upload a CSV file, set a table name, and generate SQL inserts instantly.
 - [SmoothCSV](https://smoothcsv.com) - A fast, powerful, and intuitive CSV editor for Mac, Windows, and Linux.
+- [SnapKitLab](https://snapkitlab.com/excel-csv-diff) - MIT open-source, offline browser Excel/CSV dirty-data diff & reconciliation tool (CHAR(160) NBSP cleanup, leading-zero matching "00482" = 482, duplicate key alerts, 4-sheet Audit .xlsx) plus UTF-8 BOM & GBK/semicolon CSV ⇄ JSON/JSONL conversion.
 
 ### Repair or Validate CSV
 
