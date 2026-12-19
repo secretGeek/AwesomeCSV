@@ -112,6 +112,7 @@ Here are some awesome tools for dealing with CSV:
 - [Fake Name Generator](https://www.fakenamegenerator.com/order.php) - Generate fake names with other identity data in bulk for testing.
 - [Mockium](https://softwium.com/mockium/) - Test data generator for CSV / JSON / SQL / XML.
 - [Mockaroo](https://www.mockaroo.com/) - Random data generator for CSV / JSON / SQL / Excel.
+- [FormulaSmith Sample Data](https://formulasmith.com/en/sample-data/) - Free synthetic practice datasets (sales, messy data, grades and more) as CSV, XLSX and JSON.
 
 
 ## Data
