@@ -85,6 +85,7 @@ Here are some awesome tools for dealing with CSV:
 ### Convert to or from CSV
 
 - [CSV to Table](https://github.com/vividvilla/csvtotable) - Convert CSV files to searchable and sortable HTML table.
+- [Acquill Bank Statement PDF to CSV](https://acquill.com/free-tools/bank-statement-to-csv) - Convert bank and credit card statement PDFs to CSV in the browser (the file isn't uploaded), with each row checked against the statement's balances and layouts for Excel, QuickBooks Online and Xero.
 
 ### CSV <-> JSON
 
