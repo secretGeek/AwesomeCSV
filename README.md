@@ -85,6 +85,7 @@ Here are some awesome tools for dealing with CSV:
 ### Convert to or from CSV
 
 - [CSV to Table](https://github.com/vividvilla/csvtotable) - Convert CSV files to searchable and sortable HTML table.
+- [youtube-takeout-watch-later-parser](https://github.com/myfreshtools/youtube-takeout-watch-later-parser) - Normalises YouTube's Google Takeout Watch Later CSV (translated headers, metadata rows, quoting) into clean CSV, JSON or Markdown.
 
 ### CSV <-> JSON
 
