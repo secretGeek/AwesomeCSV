@@ -67,6 +67,7 @@ Here are some awesome tools for dealing with CSV:
 - [csvstudio](http://www.csvstudio.com/) - A smart app to repair syntax errors in very large CSV files.
 - [scrubcsv](https://github.com/faradayio/scrubcsv) - Remove bad records from a CSV file and normalize (requires rust)
 - [reconcile-csv](https://github.com/OpenRefine/reconcile-csv/blob/master/README.md) - Find relationships between a set of related CSVs
+- [vetlab-reconcile](https://github.com/jason11758/vetlab-reconcile) - Zero-dependency MIT CLI for reconciling veterinary reference-lab CSV invoices against PIMS billing CSV exports with name normalization and credit-memo netting (companion to [VetLabMatch reconciliation kit](https://vetlabmatch.com/resources/vet-lab-reconciliation-kit)).
 
 ## Generate Table Schema
 
