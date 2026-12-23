@@ -67,6 +67,7 @@ Here are some awesome tools for dealing with CSV:
 - [csvstudio](http://www.csvstudio.com/) - A smart app to repair syntax errors in very large CSV files.
 - [scrubcsv](https://github.com/faradayio/scrubcsv) - Remove bad records from a CSV file and normalize (requires rust)
 - [reconcile-csv](https://github.com/OpenRefine/reconcile-csv/blob/master/README.md) - Find relationships between a set of related CSVs
+- [TableCrisp CSV Cleaner](https://tablecrisp.com/csv-cleaner) - Browser-local CSV cleaner that detects comma vs semicolon delimiters, adds UTF-8 BOM for Excel accents, removes duplicate rows, and exports typed `.xlsx` keeping long numeric IDs and leading zeros intact (free, no login or uploads).
 
 ## Generate Table Schema
 
