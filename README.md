@@ -85,6 +85,7 @@ Here are some awesome tools for dealing with CSV:
 ### Convert to or from CSV
 
 - [CSV to Table](https://github.com/vividvilla/csvtotable) - Convert CSV files to searchable and sortable HTML table.
+- [TrueSquare](https://chromewebstore.google.com/detail/truesquare-table-to-csv-e/igommpdkjlafagbocihikhjmaoimijci) - Free, open source Chrome extension that copies or downloads tables from web pages as CSV, Excel, Markdown or HTML.
 
 ### CSV <-> JSON
 
