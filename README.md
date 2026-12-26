@@ -85,6 +85,7 @@ Here are some awesome tools for dealing with CSV:
 ### Convert to or from CSV
 
 - [CSV to Table](https://github.com/vividvilla/csvtotable) - Convert CSV files to searchable and sortable HTML table.
+- [StoreCSV](https://storecsv.com/) - Free browser tool that converts messy supplier Excel/CSV sheets into import-ready Shopify product CSVs. Local processing, nothing uploaded.
 
 ### CSV <-> JSON
 
