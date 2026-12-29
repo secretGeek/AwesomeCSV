@@ -85,6 +85,7 @@ Here are some awesome tools for dealing with CSV:
 ### Convert to or from CSV
 
 - [CSV to Table](https://github.com/vividvilla/csvtotable) - Convert CSV files to searchable and sortable HTML table.
+- [MarkupSprig XML to CSV](https://markupsprig.com/xml-to-csv/) - Convert repeating XML elements to CSV rows in the browser, with attributes as columns.
 
 ### CSV <-> JSON
 
