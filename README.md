@@ -63,6 +63,7 @@ Here are some awesome tools for dealing with CSV:
 
 ### Repair or Validate CSV
 
+- [Amazon EU/UK VAT Invoice Auditor](https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg?utm_source=github&utm_medium=directory&utm_campaign=secretgeek_awesomecsv_20261229) - Local-first Chrome extension to audit Amazon EU/UK VAT invoice CSVs, validate missing VAT IDs/PDFs, and export Xero/DATEV/Lexoffice-ready ZIP packs ([bridge validator & sandbox](https://github.com/ldc861117/amazon-vat-auditor-site/releases/tag/v1.1.4)).
 - [Csvlint.go](https://github.com/Clever/csvlint) - Command line tool for validating CSV files against RFC 4180.
 - [csvstudio](http://www.csvstudio.com/) - A smart app to repair syntax errors in very large CSV files.
 - [scrubcsv](https://github.com/faradayio/scrubcsv) - Remove bad records from a CSV file and normalize (requires rust)
