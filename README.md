@@ -91,6 +91,7 @@ Here are some awesome tools for dealing with CSV:
 - [Agnes](http://www.secretgeek.net/agnes/twoWay.html) - Two way Csv to Json **.
 - [csv2json](https://www.csvjson.com/csv2json) - online tool to convert your CSV or TSV formatted data to JSON and [vice versa](https://www.csvjson.com/json2csv).
 - [csv-to-json](https://mango-is.com/tools/csv-to-json/) - Easy, privacy-friendly and offline-first online csv to json converter.
+- [DeskCheatSheet JSON to CSV Converter](https://deskcheatsheet.com/calculators/json-formatter-validator-csv-converter/) - Free in-browser two-way converter between JSON and RFC 4180 CSV, with validation and minify.
 
 
 ## Essays
