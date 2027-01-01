@@ -69,7 +69,6 @@ Here are some awesome tools for dealing with CSV:
 - [reconcile-csv](https://github.com/OpenRefine/reconcile-csv/blob/master/README.md) - Find relationships between a set of related CSVs
 
 - [csv-duplicate-merge-demo](https://github.com/zzjj9911-source/csv-duplicate-merge-demo) - Reproducible Python demo that merges duplicate CSV rows by a normalized composite key (fictional sample 18→9, broken rows flagged); README links a paid offline kit.
--
 ## Generate Table Schema
 
 - [CSV Schema](https://csv-schema.surge.sh/) &mdash; Analyzes a CSV file and generates database table schema, all within the browser
