@@ -67,6 +67,8 @@ Here are some awesome tools for dealing with CSV:
 - [csvstudio](http://www.csvstudio.com/) - A smart app to repair syntax errors in very large CSV files.
 - [scrubcsv](https://github.com/faradayio/scrubcsv) - Remove bad records from a CSV file and normalize (requires rust)
 - [reconcile-csv](https://github.com/OpenRefine/reconcile-csv/blob/master/README.md) - Find relationships between a set of related CSVs
+- [Join Lens](https://ontaraai1207.github.io/join-lens/) - Preview how a left or inner join changes CSV row counts and sums in the browser.
+- [Date Drift](https://ontaraai1207.github.io/date-drift/) - Compare day-first and month-first CSV dates and their effect on monthly totals.
 
 ## Generate Table Schema
 
